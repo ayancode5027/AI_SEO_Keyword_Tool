@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+google-ads
+scikit-learn
+numpy
+pandas
+joblib
